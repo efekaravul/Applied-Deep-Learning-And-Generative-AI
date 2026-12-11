@@ -28,3 +28,7 @@ runs/
 
 # Local AI assistant config
 CLAUDE.md
+
+# Image datasets stored next to notebooks (lokal tutulur)
+imagewoof200/
+caltech-101/
