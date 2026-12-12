@@ -23,7 +23,7 @@ transferable skill.
 2. **CNN on CIFAR-10** — linear, ReLU-dense and two-block CNN models on the same local split: ~33.5% → ~29.9% → **~72.4%** mean batch accuracy, showing what convolution adds over dense layers.
 3. **TinyVGG on Desert101** — the same CNN pattern on 320 real food photos ends near 38% train / 29% test accuracy (chance 25%). Both losses stay high and close: a textbook *underfitting* case, and the reason the course moves on to transfer learning.
 4. **Vision Transformer, Implemented Paper-Faithfully** — patch embedding via a stride-16 convolution, learnable class token and position embeddings, MSA and MLP blocks with residual connections, assembled into ViT-Base and shape-checked step by step on Caltech-101.
-5. **ShakespeareGPT** — a character-level decoder-only GPT written from scratch, with the lesson's bugs fixed and training run on a free GitHub Actions CPU runner: **[efekaravul/ShakespeareGPT](https://github.com/efekaravul/ShakespeareGPT)**.
+5. **ShakespeareGPT** — a character-level decoder-only GPT written from scratch, with the lesson's bugs fixed. A 3.2M-parameter version was trained on a free GitHub Actions CPU runner in 64 minutes; test loss fell from 4.17 (uniform guessing) to **1.50**, and the widening train/test gap after ~4,000 iterations is documented as early overfitting: **[efekaravul/ShakespeareGPT](https://github.com/efekaravul/ShakespeareGPT)**.
 
 ---
 
